@@ -16,12 +16,7 @@ Today, we begin writing our forever.</h3> -->
 
 
 <div class="typing-container">
-  <span class="line line1">
-    Once in a lifetime, someone walks into your life and changes its meaning.
-  </span>
-  <span class="line line2">
-  Today, we begin writing our forever.
-  </span>
+  <span id="typingText"></span>
 </div>
 <section class="gallery">
   <input id="gallery__item--0" type="radio" name="gallery__items" checked="true"/>
@@ -114,7 +109,6 @@ const text = `Once in a lifetime, someone walks into your life and changes its m
 Today, we begin writing our forever.`;
 
 const typingElement = document.getElementById("typingText");
-const sound = document.getElementById("typingSound");
 
 let index = 0;
 
@@ -122,10 +116,6 @@ function typeWriter() {
   if (index < text.length) {
 
     typingElement.innerHTML += text[index] === "\n" ? "<br>" : text[index];
-
-    // play typing sound
-    sound.currentTime = 0;
-    sound.play().catch(() => {});
 
     index++;
 
