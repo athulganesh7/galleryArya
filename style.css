@@ -359,18 +359,18 @@
   .gallery{
     flex:none;
     height:140vw;
-    margin-top:20px;
+    margin-top:2px;
   }
 
 
   /* Main selected photo */
   [type='radio']:checked + .gallery__item{
 
-    width:75vw;
-    height:75vw;
+    width:85vw;
+    height:85vw;
 
     left:50%;
-    margin-left:-37.5vw;
+    margin-left:-42.5vw;
 
     top:0;
 
